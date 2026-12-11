@@ -3,309 +3,538 @@
 <head>
   <meta charset="UTF-8">
   <title>QueroSerProfessor!</title>
-  <meta name="description" content="Descubra qual faculdade fazer para dar aula de cada matéria e quanto ganha um professor na rede pública, particular e no ensino superior.">
+  <meta name="description" content="Tudo o que você precisa saber antes de começar a faculdade para ser professor!">
   <link rel="icon" type="image/png" href="logo.jpeg">
   <meta property="og:title" content="QueroSerProfessor! — Guia para futuros professores">
-  <meta property="og:description" content="Um mapa direto ao ponto para descobrir qual graduação escolher para cada matéria e quanto ganha um professor no Brasil.">
+  <meta property="og:description" content="Pega o caderninho e confira essas 20 dicas essenciais para começar a faculdade de licenciatura preparado.">
   <meta property="og:image" content="capa.png">
 
   <style>
-    /* Configurações Gerais */
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       background-color: #f4f6f9;
       color: #2c3e50;
+      text-align: left;
+      margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
     }
 
-    /* Cabeçalho Colorido */
-    header {
-      background-color: #1e3a8a;
+    /* 1. CABEÇALHO DE ABERTURA */
+    .abertura {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
       color: white;
+      width: 100%;
+      padding: 65px 25px 55px 25px;
+      box-sizing: border-box;
       text-align: center;
-      padding: 60px 20px;
     }
 
-    header h1 {
-      margin: 0;
-      font-size: 36px;
-    }
-
-    header p {
-      font-size: 18px;
-      max-width: 650px;
-      margin: 15px auto 0 auto;
-      color: #dbeafe;
-    }
-
-    /* Container Principal */
-    .container {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    .titulo-secao {
-      text-align: center;
-      font-size: 28px;
-      color: #1e3a8a;
-      margin-bottom: 30px;
-    }
-
-    /* Grade de Cards (Lado a Lado) */
-    .grade-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-      margin-bottom: 60px;
-    }
-
-    .card {
-      background: white;
-      border-radius: 12px;
-      padding: 25px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-      border-top: 6px solid #2563eb;
-    }
-
-    .card h3 {
-      margin-top: 0;
-      color: #1e3a8a;
-      font-size: 20px;
-    }
-
-    .badge {
-      display: inline-block;
-      background-color: #dbeafe;
-      color: #1e40af;
-      font-weight: bold;
-      font-size: 13px;
-      padding: 4px 10px;
-      border-radius: 20px;
-      margin-bottom: 10px;
-    }
-
-    /* Seção de Salários em Destaque */
-    .grade-salarios {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-      margin-bottom: 50px;
-    }
-
-    .card-salario {
-      background: white;
-      border-radius: 12px;
-      padding: 30px 25px;
-      text-align: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-      border-bottom: 6px solid #10b981;
-    }
-
-    .valor {
+    .abertura h1 {
+      max-width: 850px;
+      margin: 0 auto 15px auto;
       font-size: 32px;
+      line-height: 1.3;
+    }
+
+    .abertura h2 {
+      margin: 0;
+      font-size: 22px;
+      color: #fde047;
       font-weight: bold;
-      color: #059669;
-      margin: 15px 0;
     }
 
-    /* Quadrado Único de Fontes de Pesquisa */
-    .caixa-fontes {
+    /* CONTAINER CENTRAL */
+    .container-principal {
+      max-width: 920px;
+      margin: -30px auto 50px auto;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    /* 2. INTRODUÇÃO */
+    .conteudo-site {
       background: white;
-      border-radius: 12px;
-      padding: 25px 30px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-      border-left: 6px solid #64748b;
+      border-radius: 14px;
+      padding: 30px 35px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+      margin-bottom: 30px;
+      border-left: 6px solid #f59e0b;
     }
 
-    .caixa-fontes h3 {
-      margin-top: 0;
-      margin-bottom: 15px;
+    .conteudo-site h2 {
+      font-size: 19px;
+      font-weight: normal;
+      line-height: 1.6;
+      margin: 0 0 15px 0;
+      color: #334155;
+    }
+
+    .conteudo-site h2:last-child {
+      margin-bottom: 0;
+      font-weight: bold;
       color: #1e3a8a;
-      font-size: 20px;
     }
 
-    .lista-fontes {
+    /* 3. SUMÁRIO EM ETIQUETAS CLICÁVEIS */
+    .sumario {
+      background: white;
+      border-radius: 14px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      margin-bottom: 35px;
+      border-top: 6px solid #1e3a8a;
+    }
+
+    .sumario h2 {
+      text-align: left;
+      color: #1e3a8a;
+      font-size: 24px;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .sumario ul {
       list-style: none;
       padding: 0;
       margin: 0;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 12px 25px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
-    .lista-fontes li {
-      font-size: 14px;
-      color: #475569;
-    }
-
-    .lista-fontes a {
-      color: #2563eb;
+    .sumario li a {
+      display: inline-block;
+      background-color: #eff6ff;
+      color: #1e40af;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 15px;
+      font-weight: bold;
+      border: 1px solid #bfdbfe;
       text-decoration: none;
-      font-weight: 600;
+      transition: background-color 0.2s;
     }
 
-    .lista-fontes a:hover {
+    .sumario li a:hover {
+      background-color: #dbeafe;
+    }
+
+    /* 4. CARDS DOS TÓPICOS */
+    .topico {
+      background: white;
+      border-radius: 14px;
+      padding: 35px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      border-top: 6px solid #2563eb;
+      text-align: left;
+    }
+
+    .topico h2 {
+      color: #1e3a8a;
+      font-size: 23px;
+      margin-top: 0;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+
+    .topico p {
+      font-size: 17px;
+      line-height: 1.65;
+      color: #475569;
+      margin-bottom: 20px;
+    }
+
+    .topico ul {
+      padding-left: 0;
+      list-style: none;
+      margin: 0;
+    }
+
+    .topico li {
+      background-color: #f8fafc;
+      border-left: 4px solid #3b82f6;
+      padding: 15px 18px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 14px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    .topico li:last-child {
+      margin-bottom: 0;
+    }
+
+    .topico strong {
+      color: #1e3a8a;
+    }
+
+    .topico a {
+      color: #2563eb !important;
       text-decoration: underline;
     }
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #64748b;
-      font-size: 14px;
-      margin-top: 30px;
+    .topico code {
+      background-color: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 15px;
+      color: #1e293b;
     }
 
-        /* Rodapé Motivacional */
+    .voltar-topo {
+      display: inline-block;
+      margin-top: 18px;
+      font-size: 14px;
+      font-weight: bold;
+      color: #64748b !important;
+      text-decoration: none !important;
+    }
+
+    .voltar-topo:hover {
+      color: #1e3a8a !important;
+    }
+
+    /* 5. RODAPÉ / MENSAGEM FINAL */
     .rodape {
-      background-color: #1e3a8a; /* Mesmo azul marinho do cabeçalho */
+      background: #1e3a8a;
       color: white;
+      width: 100%;
+      padding: 50px 25px;
+      box-sizing: border-box;
       text-align: center;
-      padding: 50px 20px 35px 20px;
-      margin-top: 60px;
-      border-top: 6px solid #2563eb; /* Detalhe azul vibrante no topo */
+      margin-top: 40px;
     }
 
     .rodape h2 {
-      margin: 0 auto 20px auto;
       font-size: 24px;
-      max-width: 750px;
-      color: #ffffff;
-      letter-spacing: 0.5px;
+      color: #fde047;
+      margin-top: 0;
     }
 
     .rodape p {
-      font-size: 16px;
-      max-width: 700px;
-      margin: 0 auto 15px auto;
-      color: #dbeafe; /* Azul bem clarinho, igual ao subtítulo do topo */
-      line-height: 1.7;
+      max-width: 750px;
+      margin: 15px auto;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #e2e8f0;
     }
 
     .rodape .frase-final {
-      margin-top: 20px;
+      font-size: 20px;
       font-weight: bold;
-      font-size: 18px;
-      color: #ffffff;
-    }
-
-    .rodape .creditos {
-      margin-top: 35px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
-      font-size: 13px;
-      color: #93c5fd;
+      margin-top: 25px;
+      color: white;
     }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <h1>Qual Faculdade Fazer e Quanto Ganha um Professor</h1>
-    <p>Um mapa direto ao ponto para você descobrir qual graduação escolher para cada matéria e como funciona a remuneração na educação.</p>
-  </header>
-
-  <div class="container">
-
-    <!-- SEÇÃO 1: MATÉRIAS E FACULDADES -->
-    <section>
-      <h2 class="titulo-secao">1. Qual faculdade fazer para cada disciplina?</h2>
-      
-      <div class="grade-cards">
-        <div class="card">
-          <span class="badge">Infantil e Fundamental I</span>
-          <h3>Todas as matérias básicas</h3>
-          <p><strong>Faculdade:</strong> Pedagogia (Licenciatura).</p>
-          <p>Prepara você para alfabetizar e dar aulas para crianças de 0 a 10 anos, além de permitir trabalhar na direção escolar.</p>
-        </div>
-
-        <div class="card">
-          <span class="badge">Linguagens</span>
-          <h3>Português, Inglês ou Espanhol</h3>
-          <p><strong>Faculdade:</strong> Letras (Licenciatura).</p>
-          <p>Você escolhe o idioma na matrícula e pode dar aulas de gramática, literatura e redação no Fundamental II e Ensino Médio.</p>
-        </div>
-
-        <div class="card">
-          <span class="badge">Exatas e Natureza</span>
-          <h3>Matemática, Física, Química ou Biologia</h3>
-          <p><strong>Faculdade:</strong> Licenciatura na própria matéria (para Biologia, o curso é <em>Ciências Biológicas</em>).</p>
-          <p>Habilita para dar aulas nos anos finais do Fundamental e no Ensino Médio.</p>
-        </div>
-
-        <div class="card">
-          <span class="badge">Ciências Humanas</span>
-          <h3>História, Geografia, Filosofia ou Sociologia</h3>
-          <p><strong>Faculdade:</strong> Licenciatura específica na disciplina escolhida.</p>
-          <p>Foca no ensino crítico e social para turmas do 6º ano ao Ensino Médio.</p>
-        </div>
-
-        <div class="card">
-          <span class="badge">Corpo e Expressão</span>
-          <h3>Educação Física e Artes</h3>
-          <p><strong>Faculdade:</strong> Licenciatura em Educação Física ou Artes (Visuais, Música, Teatro).</p>
-          <p>Atenção: precisa ser <em>Licenciatura</em> (Bacharelado em Ed. Física só vale para academias).</p>
-        </div>
-
-        <div class="card">
-          <span class="badge">Ensino Superior</span>
-          <h3>Dar aulas em Faculdades</h3>
-          <p><strong>Formação:</strong> Qualquer graduação + Pós-graduação (Especialização, Mestrado ou Doutorado).</p>
-          <p>Não exige licenciatura, mas exige titulação de pós-graduação.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SEÇÃO 2: SALÁRIOS -->
-    <section class="secao-salarios">
-      <h2 class="titulo-secao">2. Quanto ganha um professor?</h2>
-
-      <div class="grade-salarios">
-        <div class="card-salario">
-          <h3>Rede Pública (Piso Nacional)</h3>
-          <div class="valor">R$ 5.130,63</div>
-          <p>Valor mínimo garantido por lei em 2026 para jornada de <strong>40 horas semanais</strong> na educação básica. Jornadas de 20h pagam proporcionalmente.</p>
-        </div>
-
-        <div class="card-salario">
-          <h3>Escolas Particulares</h3>
-          <div class="valor">R$ 2.500 a R$ 10.000+</div>
-          <p>O pagamento é feito por <strong>hora-aula</strong>. O valor final depende da etapa de ensino, da cidade, do porte da escola ou cursinho e da carga horária semanal.</p>
-        </div>
-
-        <div class="card-salario">
-          <h3>Ensino Superior</h3>
-          <div class="valor">R$ 6.000 a R$ 25.000+</div>
-          <p>Faixa comum em universidades e centros universitários. Em instituições federais ou estaduais com <strong>doutorado e dedicação exclusiva</strong>, o salário alcança o topo da faixa.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SEÇÃO 3: FONTES DE PESQUISA -->
-    <section class="caixa-fontes">
-      <h3>Fontes de Pesquisa</h3>
-      <ul class="lista-fontes">
-        <li>• <strong>Piso Nacional (2026):</strong> <a href="https://globo.com" target="_blank" rel="noopener noreferrer">Reportagem do G1</a> e <a href="https://www.gov.br" target="_blank" rel="noopener noreferrer">Nota oficial do MEC</a></li>
-        <li>• <strong>Médias e Rede Privada:</strong> <a href="https://globo.com" target="_blank" rel="noopener noreferrer">Levantamento do G1</a> e <a href="https://sinprosp.org.br" target="_blank" rel="noopener noreferrer">Convenção Coletiva (SinproSP)</a></li>
-        <li>• <strong>Ensino Superior:</strong> <a href="https://unicamp.br" target="_blank" rel="noopener noreferrer">Tabela de Vencimentos da Unicamp</a></li>
-        <li>• <strong>Panorama Geral da Carreira:</strong> <a href="https://napratica.org.br" target="_blank" rel="noopener noreferrer">Guia de Salários (Portal Na Prática)</a></li>
-      </ul>
-    </section>
-
+  <!-- PARTE 1: TOPO DO SITE -->
+  <div class="abertura">
+    <h1>Você quer ser professor e precisa de uma ajudinha pra começar a facul???</h1>
+    <h2>!!!Eu estou aqui pra te guiar!!!</h2>
   </div>
+
+  <div class="container-principal">
+
+    <!-- PARTE 2: CONTEÚDO LOGO ABAIXO -->
+    <div class="conteudo-site">
+      <h2>E aí, futuros professores!!! Se você decidiu seguir essa carreira e tá meio perdidinho sobre por onde começar, pode relaxar, pois preparei esse guia pra te dar uma forcinha nos primeiros passos!!!</h2>
+      <h2>Já pega um caderninho e uma caneta — ou abre as notas do celular mesmo — pra não esquecer nadinha!!!</h2>
+    </div>
+
+    <!-- PARTE 3: SUMÁRIO -->
+    <div id="topo-sumario" class="sumario">
+      <h2>Sumário</h2>
+      <ul>
+        <li><a href="#topico-1">• A escolha do curso certo</a></li>
+        <li><a href="#topico-2">• Rotina de estudos na faculdade</a></li>
+        <li><a href="#topico-3">• Estágio Obrigatório</a></li>
+        <li><a href="#topico-4">• Horas Complementares</a></li>
+        <li><a href="#topico-5">• Experiência e Bolsas remuneradas</a></li>
+        <li><a href="#topico-6">• Vocabulário básico do professor</a></li>
+        <li><a href="#topico-7">• Formas de entrar na faculdade e conseguir bolsas</a></li>
+        <li><a href="#topico-8">• Como funciona a vida financeira do professor</a></li>
+        <li><a href="#topico-9">• A realidade da sala de aula (O que não te contam)</a></li>
+        <li><a href="#topico-10">• Ferramentas digitais que todo futuro professor precisa dominar</a></li>
+        <li><a href="#topico-11">• Depois de se formar: Próximos passos</a></li>
+        <li><a href="#topico-12">• Kit de Sobrevivência do futuro professor</a></li>
+        <li><a href="#topico-13">• Sites e recursos gratuitos para futuros professores</a></li>
+        <li><a href="#topico-14">• Ideias de dinâmicas "Quebra-Gelo" para o 1º dia de aula</a></li>
+        <li><a href="#topico-15">• Mitos vs. Verdades sobre ser professor</a></li>
+        <li><a href="#topico-16">• Como lidar com a família dos alunos e reuniões de pais</a></li>
+        <li><a href="#topico-17">• Como montar uma prova ou atividade justa (Avaliação)</a></li>
+        <li><a href="#topico-18">• O que fazer quando "sobra tempo" ou "falta tempo" na aula</a></li>
+        <li><a href="#topico-19">• Direitos básicos e ética do professor na escola</a></li>
+        <li><a href="#topico-20">• Como economizar e aproveitar benefícios de universitário</a></li>
+      </ul>
+    </div>
+
+    <!-- TÓPICO 1 -->
+    <div id="topico-1" class="topico">
+      <h2>A ESCOLHA DO CURSO CERTO</h2>
+      <p>Antes de sair fazendo a matrícula na empolgação, respira fundo e presta muita atenção no nome do curso pra não cair em nenhuma pegadinha!</p>
+      <ul>
+        <li><strong>Licenciatura vs. Bacharelado:</strong> Muita gente escolhe História, Biologia ou Educação Física achando que é tudo a mesma coisa, mas cuidado! O <strong>Bacharelado</strong> forma pesquisadores ou profissionais pra trabalhar em empresas e laboratórios (ou seja, ele <strong>não</strong> deixa você dar aula na escola!). Se o seu sonho é estar na sala de aula, tem que estar escrito <strong>Licenciatura</strong> no seu curso, combinado?!</li>
+        <li><strong>Pedagogia vs. Licenciaturas específicas:</strong> Quer encantar os pequenos na Educação Infantil (creche e pré-escola), ensinar no Fundamental I (1º ao 5º ano) ou até ser diretor/coordenador da escola? Então o seu lugar é na <strong>Pedagogia</strong>! Agora, se o seu coração bate mais forte por uma matéria específica (tipo Matemática, Português, Geografia, Artes...) pra dar aula pro pessoal maior (do 6º ano ao Ensino Médio), é só escolher a <strong>Licenciatura daquela matéria</strong>!</li>
+        <li><strong>Presencial, Semipresencial ou EAD:</strong> Relaxa que todas essas formas dão o exato mesmo diploma válido no Brasil inteiro! Só fica ligado numa coisa: mesmo se você escolher estudar no conforto de casa (EAD), o <strong>estágio obrigatório</strong> e algumas provas vão pedir que você vá presencialmente até a escola ou polo, tá bom?!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+        <!-- TÓPICO 2 -->
+    <div id="topico-2" class="topico">
+      <h2>ROTINA DE ESTUDOS NA FACULDADE</h2>
+      <p>A faculdade é um mundo novo e bem diferente da escola, mas nada de pânico! Olha só o que te espera pra você já chegar preparado:</p>
+      <ul>
+        <li><strong>Adeus lousa, olá PDFs:</strong> Pode dar tchau pro professor enchendo o quadro de texto pra você copiar! Na faculdade, os professores costumam mandar textos em PDF (às vezes de 20 ou 30 páginas!) antes da aula pra você ler em casa e todo mundo debater junto na sala.</li>
+        <li><strong>Fichamento e resumo acadêmico:</strong> Você vai ouvir muito a palavra "fichamento", mas não se assusta com o nome chique! É só você ler o texto e ir anotando as ideias principais e as frases mais legais junto com o número da página. Isso vai salvar a sua pele na hora das provas e trabalhos!</li>
+        <li><strong>Normas da ABNT:</strong> Todo trabalho acadêmico tem umas regrinhas de organização chamadas ABNT (tamanho da letra, margem, como citar os autores...). Não precisa arrancar os cabelos tentando decorar isso agora, porque você vai pegando o jeito na prática, mas já anota aí que ela vai ser sua parceira de facul!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+        <!-- TÓPICO 3 -->
+    <div id="topico-3" class="topico">
+      <h2>ESTÁGIO OBRIGATÓRIO</h2>
+      <p>Chegou a hora de sair dos livros e sentir o gostinho real de ser professor! Todo mundo precisa fazer o estágio obrigatório (que não é remunerado) pra pegar o diploma:</p>
+      <ul>
+        <li><strong>Quando começa:</strong> Geralmente lá pela metade do curso (a partir do 4º ou 5º semestre), quando você já tá mais seguro com a teoria!</li>
+        <li><strong>As 3 etapas do estágio:</strong> É tudo passo a passo, sem jogar você aos leões! Primeiro vem a <strong>Observação</strong> (você senta lá no fundo da sala só pra assistir às aulas de um professor já formado e anotar como ele faz). Depois vem a <strong>Coparticipação</strong> (você já começa a ajudar o professor e tirar dúvidas dos alunos). E por último, a <strong>Regência</strong> (o grande momento em que você planeja e dá suas próprias aulas pra turma!).</li>
+        <li><strong>Atenção aos horários:</strong> Se você trabalha durante o dia, já vai se planejando desde o comecinho do curso! Como a maioria das escolas funciona de manhã e à tarde, você vai precisar conversar no trabalho ou organizar seus horários pra conseguir cumprir essas horas de estágio sem sufoco.</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+        <!-- TÓPICO 4 -->
+    <div id="topico-4" class="topico">
+      <h2>HORAS COMPLEMENTARES</h2>
+      <p>Anote isso em letras garrafais no seu caderninho pra não quase perder a formatura lá na frente! Além de passar nas provas, a faculdade pede pra você juntar uma quantidade de horas extras (geralmente entre 100h e 200h até o fim do curso).</p>
+      <ul>
+        <li><strong>O que vale como hora complementar:</strong> Palestras, semanas acadêmicas, oficinas, feiras culturais, projetos sociais e cursos online com certificado!</li>
+        <li><strong>Comece desde o 1º semestre:</strong> Não deixa pra correr atrás disso nos últimos meses de facul! Participou de qualquer evento? Já baixa o certificado e guarda numa pastinha no computador ou no Google Drive pra não perder nadinha!</li>
+        <li><strong>Onde conseguir certificados de graça:</strong> Nem precisa gastar dinheiro! Existem sites oficiais e 100% gratuitos do governo que dão certificados válidos em qualquer faculdade, como a <strong>Escola Virtual Gov (EV.G)</strong> e a plataforma <strong>Aprenda Mais (MEC)</strong>. Aproveita muito!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+        <!-- TÓPICO 5 -->
+    <div id="topico-5" class="topico">
+      <h2>EXPERIÊNCIA E BOLSAS REMUNERADAS</h2>
+      <p>Quem disse que você precisa esperar se formar pra colocar a mão na massa e ainda ganhar uma graninha?! Olha só as oportunidades que existem já durante a faculdade:</p>
+      <ul>
+        <li><strong>PIBID (Iniciação à Docência):</strong> Guarde esse nome com carinho! É um programa incrível do governo federal onde você (mesmo estando nos primeiros semestres da facul!) ganha uma bolsa mensal pra ir até escolas públicas desenvolver projetos e atividades legais junto com os professores de lá. Dá experiência real e ainda ajuda nas contas!</li>
+        <li><strong>Estágio remunerado (não obrigatório):</strong> Diferente daquele estágio obrigatório que você faz de graça pra pegar o diploma, aqui você é contratado por escolas particulares ou prefeituras pra trabalhar como auxiliar de sala ou monitor. Você recebe uma bolsa-auxílio todo mês, vale-transporte e já vai pegando o jeito com as turmas desde cedo!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 6 -->
+    <div id="topico-6" class="topico">
+      <h2>VOCABULÁRIO BÁSICO DO PROFESSOR</h2>
+      <p>Todo mundo que entra na faculdade de educação começa a ouvir umas siglas e palavras diferentes logo na primeira semana! Pra você não ficar boiando na sala de aula, já anota esse mini dicionário no seu caderno:</p>
+      <ul>
+        <li><strong>BNCC (Base Nacional Comum Curricular):</strong> É como se fosse o "manual oficial" da educação no Brasil! É esse documento que diz o que cada aluno tem o direito de aprender em cada ano da escola (da creche até o Ensino Médio). Você vai usar isso a carreira inteira!</li>
+        <li><strong>Plano de Aula:</strong> É o roteiro que o professor prepara antes de entrar na sala! Nele você escreve o que vai ensinar naquele dia, quanto tempo vai durar, quais materiais vai usar e como vai avaliar se a turma aprendeu mesmo.</li>
+        <li><strong>Didática:</strong> É a arte de ensinar! Não basta o professor saber muito de matemática ou história; ter didática é saber transformar um assunto difícil em algo leve, claro e interessante pros alunos entenderem de verdade.</li>
+        <li><strong>TCC (Trabalho de Conclusão de Curso):</strong> É o projeto final que você faz lá no último ano da facul (pode ser uma pesquisa escrita ou um artigo) sobre algum tema da educação que você goste, pra apresentar e pegar o seu tão sonhado diploma!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 7 -->
+    <div id="topico-7" class="topico">
+      <h2>FORMAS DE ENTRAR NA FACULDADE E CONSEGUIR BOLSAS</h2>
+      <p>Tá preocupado com a mensalidade ou não sabe como garantir sua vaga?! Respira fundo porque existem vários caminhos (inclusive gratuitos e até com ajuda financeira!) pra você realizar esse sonho:</p>
+      <ul>
+        <li><strong>ENEM, SISU, ProUni e FIES:</strong> Fazendo a prova do <strong>ENEM</strong>, você abre várias portas! Com a sua nota, dá pra tentar vaga 100% gratuita em universidades públicas pelo <strong>SISU</strong>, conseguir bolsas de estudo de 50% ou 100% em faculdades particulares pelo <strong>ProUni</strong>, ou financiar o curso com juros bem baixos pelo <strong>FIES</strong>.</li>
+        <li><strong>Universidades Públicas vs. Particulares:</strong> As faculdades públicas (federais e estaduais) são totalmente gratuitas e ótimas pra quem quer fazer pesquisa, mas costumam ter horários mais rígidos. Já as particulares oferecem mais opções de horários (como estudar só à noite ou EAD) e têm vestibulares próprios bem tranquilos de fazer!</li>
+        <li><strong>Pé-de-Meia Licenciaturas:</strong> Fica de olho nesse programa do governo! Ele foi criado justamente pra incentivar quem tira boas notas no ENEM e escolhe fazer faculdade pra ser professor (licenciatura), oferecendo uma bolsa mensal pra ajudar o estudante a se manter firme até se formar!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 8 -->
+    <div id="topico-8" class="topico">
+      <h2>COMO FUNCIONA A VIDA FINANCEIRA DO PROFESSOR</h2>
+      <p>Bora falar de dinheiro sem tabu! É super importante você saber como funciona o salário e a rotina de trabalho antes mesmo de entrar na facul, pra já ir se planejando:</p>
+      <ul>
+        <li><strong>Salário base (Piso Salarial Nacional do Magistério):</strong> No Brasil, existe uma lei que define o valor mínimo que um professor da rede pública deve receber por 40 horas semanais de trabalho! Esse valor é reajustado todo ano e pode aumentar bastante dependendo do estado, da prefeitura e se você fizer pós-graduação ou mestrado.</li>
+        <li><strong>Rede pública vs. Rede privada:</strong> Na <strong>rede pública</strong> (escolas municipais e estaduais), você pode entrar por concurso público (que dá estabilidade no emprego!) ou por contrato temporário, recebendo um salário fixo mensal. Já nas <strong>escolas particulares</strong>, você geralmente ganha por <strong>hora-aula</strong> dada (então o salário varia de acordo com a quantidade de turmas que você pegar), além de ter benefícios como bolsa de estudos para filhos!</li>
+        <li><strong>Tempo em sala vs. Hora-atividade:</strong> Nem todo o horário de trabalho do professor é dando aula na frente da lousa! Por lei, uma parte da sua carga horária (chamada de <strong>hora-atividade</strong>) é remunerada justamente pra você preparar aulas, corrigir provas, preencher diários e participar de reuniões pedagógicas.</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 9 -->
+    <div id="topico-9" class="topico">
+      <h2>A REALIDADE DA SALA DE AULA (O QUE NÃO TE CONTAM)</h2>
+      <p>A faculdade ensina muita teoria linda, mas na prática da escola existem desafios reais que ninguém conta antes! Saber disso desde já vai te deixar muito mais preparado:</p>
+      <ul>
+        <li><strong>Inclusão escolar e adaptações:</strong> Em quase toda turma você vai receber alunos com autismo, TDAH, dislexia ou alguma deficiência. O professor precisa adaptar atividades e provas (muitas vezes com a ajuda do <strong>AEE — Atendimento Educacional Especializado</strong>) pra garantir que todo mundo aprenda no seu próprio ritmo!</li>
+        <li><strong>Gestão de sala e indisciplina:</strong> Não basta só dominar o conteúdo; você vai precisar aprender a conquistar a atenção da turma, lidar com conversas paralelas, uso de celular e saber colocar limites com firmeza e respeito, sem precisar perder a paciência.</li>
+        <li><strong>Saúde vocal e mental:</strong> A sua voz é o seu principal instrumento de trabalho! Aprender a beber bastante água durante as aulas, não forçar a garganta gritando e saber separar o horário de trabalho do seu descanso em casa é fundamental pra não adoecer ao longo da carreira.</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 10 -->
+    <div id="topico-10" class="topico">
+      <h2>FERRAMENTAS DIGITAIS QUE TODO FUTURO PROFESSOR PRECISA DOMINAR</h2>
+      <p>Hoje em dia a tecnologia é a melhor amiga do professor (tanto na facul quanto na sala de aula!). Se você já for pegando o jeito nessas ferramentas desde agora, vai economizar horas de trabalho:</p>
+      <ul>
+        <li><strong>Canva e PowerPoint:</strong> Sabe aqueles slides bonitos, mapas mentais, caça-palavras e folhinhas de atividades ilustradas?! O <strong>Canva</strong> (que inclusive tem versão gratuita com recursos extras pra professores!) e o PowerPoint vão deixar suas aulas e seminários da faculdade super visuais e criativos!</li>
+        <li><strong>Google Classroom, Drive e Forms:</strong> A maioria das escolas e faculdades usa o pacote do Google! O <strong>Google Drive</strong> serve pra guardar todos os seus materiais na nuvem sem perder nada, o <strong>Classroom</strong> pra postar tarefas e avisos pras turmas, e o <strong>Google Forms</strong> é maravilhoso pra criar provas e quiz que corrigem a nota sozinhos!</li>
+        <li><strong>Inteligência Artificial (IA) como aliada:</strong> Ferramentas como o Gemini e o ChatGPT não servem pra fazer o trabalho por você, mas são incríveis pra te ajudar a ter ideias de dinâmicas diferentes, adaptar textos difíceis pro nível da turma ou montar rascunhos de exercícios rapidinho!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 11 -->
+    <div id="topico-11" class="topico">
+      <h2>DEPOIS DE SE FORMAR: PRÓXIMOS PASSOS</h2>
+      <p>Pegou o diploma na mão?! Parabéns, professor(a)!! Você merece!!! Mas a jornada não acaba na formatura — olha só os principais caminhos pra você já sair trabalhando e continuar crescendo na carreira:</p>
+      <ul>
+        <li><strong>Concursos públicos municipais e estaduais:</strong> É o caminho mais buscado por quem quer estabilidade! Você faz uma prova (e análise de títulos) aberta pela prefeitura da sua cidade ou pelo governo do seu estado. Passando dentro das vagas, você se torna professor efetivo (concursado) com cargo fixo!</li>
+        <li><strong>Processo Seletivo Simplificado (PSS / contratação temporária):</strong> Enquanto não sai concurso público, as prefeituras e estados abrem seleções rápidas (geralmente por análise de currículo/tempo de serviço ou prova simples) pra contratar professores temporários por 1 ou 2 anos. É uma ótima porta de entrada pra já começar a dar aula logo depois de formado!</li>
+        <li><strong>Pós-graduação, Mestrado e Doutorado:</strong> Quer aumentar o seu salário ou dar aula na faculdade no futuro?! Fazer uma <strong>Pós-graduação (Especialização)</strong> — como Psicopedagogia ou Educação Especial — já costuma dar aumento no plano de carreira das escolas! E se o seu sonho for ser professor universitário ou pesquisador, o próximo passo é o <strong>Mestrado</strong> e o <strong>Doutorado</strong>!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 12 -->
+    <div id="topico-12" class="topico">
+      <h2>KIT DE SOBREVIVÊNCIA DO FUTURO PROFESSOR</h2>
+      <p>Chegou o grande dia de ir pro estágio ou dar sua primeira aula e bateu aquele friozinho na barriga?! Relaxa! Dá uma olhada em tudo o que vale a pena colocar na mochila antes de sair de casa:</p>
+      <ul>
+        <li><strong>Garrafa de água:</strong> Item número 1 de sobrevivência pra cuidar da sua voz durante as aulas!</li>
+        <li><strong>Canetões de quadro branco e apagador próprio:</strong> Vai por mim, nem sempre a escola tem canetão com tinta na hora que você precisa! Se a escola que você for ter que usar giz de cera no quadro negro, tenha um extra na mochila também!</li>
+        <li><strong>Pen drive com os slides salvos em PDF:</strong> Salvar em PDF garante que a letra e as imagens da sua apresentação não vão desconfigurar no computador da escola!</li>
+        <li><strong>Plano de aula impresso + "Carta na manga":</strong> Tenha sempre uma atividade extra ou dinâmica rápida anotada caso a turma termine tudo antes do sinal bater!</li>
+        <li><strong>Caderninho / Diário de bordo:</strong> Pra anotar tudo o que deu certo, o que precisa melhorar e as horas do seu estágio!</li>
+        <li><strong>Lanchinho rápido e remédio básico (dor de cabeça/garganta):</strong> Porque ninguém consegue ensinar bem de barriga vazia ou com dor, né?!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 13 -->
+    <div id="topico-13" class="topico">
+      <h2>SITES E RECURSOS GRATUITOS PARA FUTUROS PROFESSORES</h2>
+      <p>Salvar sites bons nos favoritos do navegador vai economizar horas da sua vida na facul e na preparação das aulas! Olha só essa seleção 100% gratuita que vale ouro:</p>
+      <ul>
+        <li><strong><a href="https://novaescola.org.br" target="_blank">Nova Escola:</a></strong> Um verdadeiro tesouro pros professores! Lá você encontra milhares de planos de aula prontos, ideias de atividades e reportagens sobre educação, tudo já alinhado à BNCC.</li>
+        <li><strong><a href="http://mec.gov.br" target="_blank">Portal do Professor (MEC):</a></strong> Plataforma oficial do Ministério da Educação cheia de sugestões de aulas, vídeos, áudios e recursos multimídia gratuitos pra deixar suas explicações mais dinâmicas.</li>
+        <li><strong><a href="http://dominiopublico.gov.br" target="_blank">Domínio Público:</a></strong> Uma biblioteca digital gigante e gratuita onde você pode baixar livros clássicos da literatura, obras pedagógicas e textos históricos em PDF sem pagar nada.</li>
+        <li><strong><a href="https://wordwall.net" target="_blank">Wordwall</a> e <a href="https://kahoot.com" target="_blank">Kahoot!:</a></strong> Quer transformar uma revisão de prova numa competição super divertida na sala?! Esses dois sites deixam você criar jogos de perguntas, roletas e quizzes interativos rapidinho!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 14 -->
+    <div id="topico-14" class="topico">
+      <h2>IDEIAS DE DINÂMICAS "QUEBRA-GELO" PARA O 1º DIA DE AULA</h2>
+      <p>Chegou a sua primeira aula na frente da turma e deu aquele branco de como começar?! Relaxa! Fazer uma dinâmica rápida nos primeiros 15 minutos ajuda a quebrar a timidez e já cria uma conexão legal com os alunos:</p>
+      <ul>
+        <li><strong>Para os pequenos (Educação Infantil e Fundamental I) — "A Bola da Apresentação":</strong> Faça uma rodinha e passe uma bolinha macia (ou bichinho de pelúcia) ao som de uma música. Quando a música parar, quem estiver com a bola diz o nome, a idade e qual é o seu animal ou desenho favorito! Simples, divertido e todo mundo participa!</li>
+        <li><strong>Para adolescentes (Fundamental II e Ensino Médio) — "Duas Verdades e Uma Mentira":</strong> Escreva no quadro três frases curtas sobre você (duas verdadeiras e uma mentira bem criativa) e peça pra turma adivinhar qual é a falsa! Depois, convide alguns alunos pra fazerem o mesmo sobre eles — isso rende boas risadas e deixa o clima super leve!</li>
+        <li><strong>Para jovens e adultos (EJA e Ensino Técnico) — "O Que Eu Trago na Mochila?":</strong> Peça pra cada aluno dizer o seu nome e falar uma qualidade ou experiência que ele "traz na mochila" pro curso (como paciência, curiosidade, vontade de aprender...) e o que ele espera levar daquela matéria no final do ano!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 15 -->
+    <div id="topico-15" class="topico">
+      <h2>MITOS VS. VERDADES SOBRE SER PROFESSOR</h2>
+      <p>Quando a gente decide fazer licenciatura, sempre aparece alguém falando um monte de coisa que dá até um friozinho na barriga, né?! Bora derrubar os maiores mitos da profissão agora mesmo:</p>
+      <ul>
+        <li><strong>Mito 1: "O professor precisa saber responder todas as perguntas dos alunos na hora."</strong><br>
+        <strong>Verdade:</strong> Ninguém no mundo sabe tudo! Se algum aluno fizer uma pergunta muito difícil que você não lembra na hora, seja sincero e diga: <em>"Essa é uma ótima pergunta! Vou pesquisar certinho e trago a resposta pra vocês na próxima aula!"</em>. Os alunos respeitam muito mais um professor honesto e comprometido do que alguém que inventa resposta!</li>
+
+        <li><strong>Mito 2: "Quem faz licenciatura só pode trabalhar dentro da sala de aula."</strong><br>
+        <strong>Verdade:</strong> A sala de aula é o caminho principal, mas o diploma de licenciatura abre muitas outras portas! Você também pode trabalhar escrevendo livros didáticos, criando cursos online, atuando em museus, ONGs, projetos educativos de empresas ou na coordenação pedagógica!</li>
+
+        <li><strong>Mito 3: "Você precisa nascer com um 'dom mágico' pra conseguir dar aula."</strong><br>
+        <strong>Verdade:</strong> Dar aula é uma habilidade que você constrói com estudo, prática e carinho pelo que faz! É super normal gaguejar, ficar nervoso ou errar o tempo da aula nas primeiras vezes — com o tempo você pega o jeito e descobre o seu próprio estilo de ensinar!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 16 -->
+    <div id="topico-16" class="topico">
+      <h2>COMO LIDAR COM A FAMÍLIA DOS ALUNOS E REUNIÕES DE PAIS</h2>
+      <p>Ensinar não é só conversar com os alunos — você também vai lidar direto com pais, mães e responsáveis! Muita gente fica nervosa na primeira reunião de pais, mas com essas dicas você vai tirar de letra:</p>
+      <ul>
+        <li><strong>Comece sempre pelos elogios:</strong> Precisa dar uma notícia difícil (tipo nota baixa ou bagunça na sala)?! Nunca comece reclamando! Fale primeiro sobre algo legal que o aluno faz bem (se ele é criativo, educado, participa...) e depois explique onde ele precisa melhorar. Isso deixa a família muito mais aberta pra te ouvir e ajudar!</li>
+        <li><strong>Tenha tudo anotado (Registros salvam!):</strong> Não confie só na memória! Tenha um caderninho ou planilha onde você anota datas de tarefas não entregues, conversas sérias ou faltas. Na hora da reunião, mostrar fatos anotados passa muito profissionalismo e segurança!</li>
+        <li><strong>Mantenha a calma e seja parceiro:</strong> Lembre-se de que você e a família estão no mesmo time torcendo pro aluno aprender! Mesmo que algum responsável chegue estressado, respira fundo, fala com calma, educação e mostra que você tá ali pra buscar uma solução juntos!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 17 -->
+    <div id="topico-17" class="topico">
+      <h2>COMO MONTAR UMA PROVA OU ATIVIDADE JUSTA (AVALIAÇÃO)</h2>
+      <p>Na escola a gente só fazia prova, mas na faculdade você aprende que criar uma avaliação justa é uma arte! Anota essas dicas pra não assustar seus futuros alunos:</p>
+      <ul>
+        <li><strong>Misture níveis de dificuldade:</strong> Uma prova bem feita não pode ser impossível e nem fácil demais! O segredo é colocar algumas questões mais fáceis (pra dar confiança pro aluno), algumas médias (pra testar o que ele entendeu) e uma ou duas mais desafiadoras (pra quem realmente se aprofundou no assunto).</li>
+        <li><strong>Nada de "pegadinhas" maldosas:</strong> Prova serve pra descobrir o que o aluno aprendeu, e não pra confundir ele com palavras difíceis ou frases enganosas! Escreva perguntas claras, diretas e revise tudo antes de imprimir pra ter certeza de que não ficou nenhuma dúvida.</li>
+        <li><strong>Vá além da prova escrita:</strong> Nem todo aluno mostra o que sabe numa folha de papel! Experimente avaliar também com trabalhos em grupo, debates, seminários, criação de cartazes ou jogos — assim você dá chance pra diferentes talentos brilharem na sala!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 18 -->
+    <div id="topico-18" class="topico">
+      <h2>O QUE FAZER QUANDO "SOBRA TEMPO" OU "FALTA TEMPO" NA AULA</h2>
+      <p>Esse é o maior medo de quem tá começando: preparar uma aula inteira e ela acabar em 20 minutos — ou o sinal bater bem no meio da sua explicação! Relaxa que com esse truque você domina o relógio:</p>
+      <ul>
+        <li><strong>Divida a aula em "blocos":</strong> Uma aula normal costuma durar 50 minutos. Pra não se perder, divida o tempo no seu plano de aula: por exemplo, 5 minutos pra chamada e acolhida, 20 minutos de explicação, 20 minutos de atividade prática e os últimos 5 minutos pra tirar dúvidas e fechar o assunto!</li>
+        <li><strong>Quando sobrar tempo (Atividade Carta na Manga):</strong> A turma terminou tudo rapidinho e ainda faltam 15 minutos pro sinal?! Tenha sempre anotado no seu caderno uma brincadeira rápida de revisão (tipo jogo da forca com palavras da matéria, quiz oral em duplas ou pedir pros alunos criarem uma pergunta sobre a aula). Isso mantém a turma focada sem virar bagunça!</li>
+        <li><strong>Quando faltar tempo (Não entre em pânico!):</strong> O sinal bateu e não deu tempo de terminar?! Acontece com TODO professor! Apenas pare num ponto que faça sentido, avise a turma com calma que vocês vão continuar dali na próxima aula e anote no seu caderno exatamente onde parou pra não esquecer!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 19 -->
+    <div id="topico-19" class="topico">
+      <h2>DIREITOS BÁSICOS E ÉTICA DO PROFESSOR NA ESCOLA</h2>
+      <p>Desde o primeiro dia de estágio, você já é visto como um profissional dentro da escola! Anota essas regrinhas de ouro de ética e segurança pra nunca passar aperto:</p>
+      <ul>
+        <li><strong>Cuidado com fotos e redes sociais:</strong> Deu vontade de tirar uma selfie fofa com a turma ou gravar um vídeo da aula pro TikTok/Instagram?! <strong>Nunca</strong> poste o rosto ou o nome de alunos (principalmente menores de idade) sem autorização formal da escola e dos pais! Proteger a imagem dos estudantes é lei e evita problemas sérios.</li>
+        <li><strong>Sigilo e respeito com os alunos:</strong> Notas baixas, dificuldades de aprendizagem ou diagnósticos médicos de um aluno são informações confidenciais! Nunca exponha a nota de alguém em voz alta pra turma rir e nem comente assuntos particulares dos alunos fora da sala dos professores ou da coordenação.</li>
+        <li><strong>Postura profissional e apoio da equipe:</strong> Viu alguma situação delicada na escola (como bullying, brigas ou suspeita de maus-tratos)?! Você não precisa resolver tudo sozinho! Aja com firmeza pra proteger os alunos na hora e comunique imediatamente a <strong>coordenação pedagógica ou a direção</strong> da escola, que têm o preparo e o dever legal de tomar as providências certas!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+    <!-- TÓPICO 20 -->
+    <div id="topico-20" class="topico">
+      <h2>COMO ECONOMIZAR E APROVEITAR BENEFÍCIOS DE UNIVERSITÁRIO</h2>
+      <p>A vida de estudante nem sempre tem o bolso cheio, né?! Mas sabendo usar os benefícios certos, você economiza uma boa grana durante toda a facul:</p>
+      <ul>
+        <li><strong>Carteirinha de Estudante (Meia-entrada e transporte):</strong> Assim que fizer a matrícula, já providencie sua carteirinha de estudante! Com ela você paga meia-entrada em cinemas, teatros, shows, museus e eventos culturais — e em muitas cidades ainda consegue <strong>passe livre ou meia-passagem no ônibus</strong> pra ir estudar!</li>
+        <li><strong>Economia com livros e xerox:</strong> Não saia comprando todos os livros caros logo na primeira semana! Use e abuse da <strong>biblioteca física e digital da sua faculdade</strong> (onde você pega livros emprestados de graça!) e leia os textos em PDF direto no computador, tablet ou celular antes de gastar dinheiro imprimindo tudo!</li>
+        <li><strong>Descontos digitais e programas gratuitos:</strong> Seu e-mail institucional da faculdade (aquele que termina com <code>.edu.br</code> ou parecido) vale ouro! Com ele você consegue acesso gratuito ou com super desconto a ferramentas como o <strong>Pacote Office (Word, PowerPoint, Excel)</strong>, <strong>Canva Educacional</strong>, <strong>Spotify Universitário</strong> e vários softwares de estudo!</li>
+      </ul>
+      <a href="#topo-sumario" class="voltar-topo">↑ Voltar ao sumário</a>
+    </div>
+
+  </div> <!-- FECHAMENTO DO CONTAINER PRINCIPAL -->
 
   <!-- RODAPÉ / MENSAGEM FINAL -->
   <footer class="rodape">
-    <h2>VOCÊ JÁ SABE O CAMINHO E O SEU VALOR NA EDUCAÇÃO!</h2>
-    <p>Agora que você já descobriu qual licenciatura escolher e como funciona a remuneração na rede pública, particular e no ensino superior, já está dando um passo gigante rumo ao seu futuro!</p>
-    <p>Investir na sua formação — seja na graduação, pós, mestrado ou doutorado — abre portas para planos de carreira, concursos e oportunidades incríveis em sala de aula. Planeje seus estudos, valorize o seu trabalho e vá com tudo!</p>
-    <p class="frase-final">!!!Sucesso na jornada, futuro(a) professor(a)!!! A sala de aula espera por você!!!</p>
-    <p class="creditos">QueroSerProfessor! • Guia informativo sobre a carreira docente no Brasil (2026)</p>
+    <h2>VOCÊ CHEGOU ATÉ AQUI — E JÁ DEU O PRIMEIRO PASSO!</h2>
+    <p>Se você leu até o final e anotou tudo no seu caderninho (ou no celular), pode ter certeza de que já vai entrar na faculdade muito mais preparado(a) do que a maioria!</p>
+    <p>Ser professor é transformar vidas todos os dias — e o mundo precisa muito da sua dedicação, da sua paciência e da sua vontade de ensinar. Vai com tudo, confia no seu potencial e aproveita cada fase dessa jornada incrível!</p>
+    <p class="frase-final">!!!Boa sorte na facul, futuro(a) professor(a)!!! Você vai arrasar!!!</p>
   </footer>
-
 
 </body>
 </html>
